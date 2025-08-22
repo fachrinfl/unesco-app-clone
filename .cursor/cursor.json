@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/getcursor/cursor-configs/main/schema.json",
+  "projectName": "React Native Large Structure",
+  "techStack": [
+    "React Native",
+    "Expo",
+    "TypeScript",
+    "Zustand",
+    "Firebase",
+    "Sentry",
+    "PostHog"
+  ],
+  "folderConventions": {
+    "src/app": "Expo Router pages; handles routing only and imports UI from features/",
+    "src/application": "Global application setup: navigation, providers, contexts, and global hooks",
+    "src/features": "Modular domain-driven feature structure; each feature has screens, components, hooks, services, types, and store",
+    "src/shared": "Reusable components, hooks, utilities, constants, configs, and global types shared across features",
+    "src/injectables": "External SDK setups and singletons (Firebase, Sentry, Axios, etc)",
+    "src/state": "Global Zustand store and middleware for centralized state management",
+    "tests": "Unit, integration, and end-to-end testing setup"
+  },
+  "fileConventions": {
+    "components": "PascalCase (e.g., LoginScreen.tsx, ProductCard.tsx)",
+    "hooks": "kebab-case (e.g., use-auth.ts)",
+    "services": "kebab-case (e.g., auth-service.ts)",
+    "utils": "kebab-case (e.g., format-currency.ts)",
+    "providers": "kebab-case (e.g., theme-provider.tsx)",
+    "context": "kebab-case (e.g., locale-context.tsx)",
+    "folders": "kebab-case only (e.g., product/screens/)",
+    "store": "Zustand slices in kebab-case per domain"
+  },
+  "fileExtensions": {
+    "components": ".tsx",
+    "logic": ".ts"
+  },
+  "routing": {
+    "type": "expo-router",
+    "layout": "src/app/_layout.tsx",
+    "index": "src/app/index.tsx",
+    "featureBasedRouting": true
+  },
+  "testing": {
+    "unit": "tests/unit/",
+    "integration": "tests/integration/",
+    "e2e": {
+      "maestro": "tests/e2e/maestro/",
+      "detox": "tests/e2e/detox/"
+    },
+    "setup": "tests/setup/"
+  },
+  "env": {
+    "file": ".env",
+    "example": ".env.example",
+    "recommendedLocation": "root project directory"
+  },
+  "recommendedPractices": [
+    "Use feature-based modular architecture under src/features",
+    "Use shared/ for cross-feature code to avoid duplication",
+    "Always isolate SDK setup in injectables/",
+    "Keep providers centralized under application/providers",
+    "Follow kebab-case for non-component files and PascalCase for React Components",
+    "Write atomic components (atoms, molecules, organisms) in shared/components",
+    "Store reusable logic in shared/hooks and shared/utils",
+    "Use Zustand for scalable state management under state/"
+  ]
+}

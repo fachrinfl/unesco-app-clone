@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "174743096023",
+    "firebase_url": "https://unesco-clone-app-default-rtdb.firebaseio.com",
+    "project_id": "unesco-clone-app",
+    "storage_bucket": "unesco-clone-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174743096023:android:5b94481c8f613f9bfabe92",
+        "android_client_info": {
+          "package_name": "com.fachrinfl.unescoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq1blorOalZEp3I0XH_M4_3sVOqUTc9zY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174743096023:android:4cdc99bcc1006694fabe92",
+        "android_client_info": {
+          "package_name": "com.fachrinfl.unescoapp.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq1blorOalZEp3I0XH_M4_3sVOqUTc9zY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174743096023:android:9eae2fca5aec2903fabe92",
+        "android_client_info": {
+          "package_name": "com.fachrinfl.unescoapp.preview"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq1blorOalZEp3I0XH_M4_3sVOqUTc9zY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
